@@ -1,4 +1,3 @@
-# data-digger-
 # DATA DIGGER – SQL Database Project
 
 ## 📌 Project Overview
